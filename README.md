@@ -23,6 +23,8 @@
 ## nlp2go   
 **Hosting nlp models in one line**  
 
+This repository is archived. To reproduce an older example, check the [dependency list](requirements.txt) and [package](nlp2go) against the [demo site](demo_site) and [tests](test). Use a local fixture to compare one request and response with the [documentation](docs) before relying on a historical endpoint.
+
 ### Demo
 [demo website](https://demo.voidful.tech)
 
